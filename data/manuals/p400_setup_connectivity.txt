@@ -1,0 +1,29 @@
+[SYNTHETIC SAMPLE DATA — Generic Customer Support Scenario; Not Real Product Terms]
+
+# Series P400 Desktop Printer — Connectivity & Setup Manual
+
+Document ID: MAN-P400-02
+Category: manuals
+Revision: 1.8
+
+## 1. Initial Setup
+Remove all orange protective tape from the paper tray and ink carriage before powering on. Install the starter ink cartridges labeled Cyan, Magenta, Yellow, and Black until each clicks into place. Allow approximately 4 minutes for automatic printhead priming.
+
+## 2. Wi-Fi Configuration
+1. Press and hold the Wireless button for 3 seconds until the blue Wi-Fi indicator blinks rapidly.
+2. Open the printer setup utility on Windows 10/11 or macOS 12+.
+3. Select the home Wi-Fi network and enter the WPA2/WPA3 passphrase.
+4. Once connected, the blue Wi-Fi indicator turns solid.
+
+Note: Captive portal networks (such as hotel or public hotspot login screens) are not supported directly by the printer.
+
+## 3. USB Connection
+Connect a shielded USB 2.0 A-to-B cable (maximum recommended length: 2 meters) directly to the host computer rather than an unpowered USB hub.
+
+## 4. Supported Operating Systems
+- Windows 10 (64-bit) and Windows 11
+- macOS 12 Monterey through macOS 15
+- Ubuntu Linux 22.04 LTS and 24.04 LTS (x86_64) via standard CUPS driver
+
+## 5. Firmware Updates
+Firmware updates are delivered through the desktop setup utility. Do not disconnect power during a firmware update; an interrupted update can leave the printer unresponsive and displaying Error E-99.

@@ -1,0 +1,25 @@
+[SYNTHETIC SAMPLE DATA — Generic Customer Support Scenario; Not Real Product Terms]
+
+# Print Quality, Paper Jam & Wi-Fi Troubleshooting Guide
+
+Document ID: TRB-PQ-02
+Category: troubleshooting
+Revision: 1.6
+
+## 1. Streaks, Faded Prints, or Missing Colors
+1. Run the built-in Nozzle Check pattern from the printer maintenance menu.
+2. If gaps appear in any color bar, run one Standard Printhead Cleaning cycle.
+3. Wait 5 minutes and repeat the Nozzle Check.
+4. Do not run more than 3 consecutive Deep Cleaning cycles in a single day, as excessive ink flushing can saturate the waste ink pad.
+
+## 2. Frequent Paper Jams
+- Fan the paper stack before loading to reduce static adhesion.
+- Adjust the sliding paper guides snugly against the paper edges without bending the sheets.
+- Avoid mixing different paper weights or curled sheets in the same tray.
+- Clean rubber feed rollers with a lint-free cloth lightly moistened with distilled water.
+
+## 3. Printer Shows Offline on Wi-Fi
+- Confirm the blue Wi-Fi indicator is solid (not blinking).
+- Restart your wireless router and the printer, waiting 60 seconds before reconnecting.
+- Assign a static IP address or DHCP reservation in your router if the printer disconnects daily.
+- Ensure the computer and printer are connected to the same subnet (avoid guest networks with client isolation enabled).

@@ -1,0 +1,34 @@
+[SYNTHETIC SAMPLE DATA — Generic Customer Support Scenario; Not Real Product Terms]
+
+# Printer Power & Startup Troubleshooting Guide
+
+Document ID: TRB-PWR-01
+Category: troubleshooting
+Revision: 2.1
+
+## Issue: Printer Has Stopped Working or Will Not Turn On
+
+Before submitting a repair or warranty claim, perform these diagnostic steps in order:
+
+### Step 1: Verify Power Source
+- Plug the printer directly into a known-working wall outlet, bypassing surge protectors or power strips temporarily.
+- Test the outlet with a lamp or phone charger to confirm live power.
+
+### Step 2: Inspect the Power Adapter and Cord
+- Check for frayed insulation, bent prongs, or loose connections at the rear socket.
+- If the power adapter brick feels excessively hot or emits a burning odor, disconnect immediately and do not retry.
+
+### Step 3: Perform a Hard Power Reset
+1. While the printer is switched on (if possible), disconnect the power cord from the rear of the unit.
+2. Unplug the power cord from the wall outlet.
+3. Disconnect all USB and Ethernet cables.
+4. Wait 60 full seconds to discharge internal capacitors.
+5. Reconnect the power cord directly to the wall outlet, then to the printer, and press the Power button.
+
+### Step 4: Check Error Codes
+- Error E-04: Paper jam in rear duplexer. Clear all torn scraps and close the door firmly.
+- Error E-12: Carriage stalled. Inspect the carriage rail for obstructions.
+- Error E-99: Corrupted firmware state. Attempt USB recovery mode; if it fails, hardware service is required.
+
+### Step 5: Escalation Criteria
+If the printer still shows no lights or displays a persistent Solid Red LED after a hard power reset, stop further disassembly. Opening the outer chassis voids the hardware warranty. Gather your proof of purchase, serial number, and a brief list of completed troubleshooting steps to submit a warranty repair request.

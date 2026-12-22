@@ -1,0 +1,20 @@
+[SYNTHETIC SAMPLE DATA — Generic Customer Support Scenario; Not Real Product Terms]
+
+# Customer Support Returns, Refunds & Replacement Policy
+
+Document ID: POL-RET-01
+Category: support_policies
+Effective Date: 2026-01-01
+Authority Level: Official Policy Document
+
+## 1. Standard Return Window
+Customers may return eligible printers within 30 days of the confirmed delivery date for a full refund to the original payment method. Items returned opened must include all original accessories, power cords, and manuals. Opened items missing essential accessories may be subject to a 15% restocking fee.
+
+## 2. Defective-on-Arrival (DOA) Policy
+Units reported as non-functional within 14 days of delivery qualify for immediate DOA replacement with expedited shipping at zero cost to the customer.
+
+## 3. Repair Turnaround Time
+Standard in-warranty depot repairs are completed within 7 to 10 business days from the date the printer arrives at the authorized service center.
+
+## 4. Refund Processing Timeline
+Once a returned unit passes inspection (within 3 business days of receipt), refunds are initiated to the original payment method and typically appear within 5 to 7 business days depending on the issuing bank.

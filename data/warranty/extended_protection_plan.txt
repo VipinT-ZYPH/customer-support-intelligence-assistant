@@ -1,0 +1,17 @@
+[SYNTHETIC SAMPLE DATA — Generic Customer Support Scenario; Not Real Product Terms]
+
+# Extended Protection Plan Overview
+
+Document ID: WTY-EXT-02
+Category: warranty
+Effective Date: 2026-01-01
+Authority Level: Official Policy Document
+
+## 1. Optional Coverage
+Customers may purchase an optional 2-year Extended Protection Plan within 30 days of the original printer purchase date. This extends total coverage from 12 months to 36 months (3 years) from the original purchase date.
+
+## 2. Accidental Damage Benefit
+Unlike the standard 12-month Limited Hardware Warranty, the optional Extended Protection Plan includes up to 1 accidental damage incident per coverage year (such as minor drops or liquid spills), subject to a $29 service deductible per incident.
+
+## 3. Transferability
+An active Extended Protection Plan may be transferred once to a new owner if the original purchaser submits a transfer request with the original receipt and serial number.

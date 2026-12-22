@@ -1,0 +1,19 @@
+[SYNTHETIC SAMPLE DATA — Generic Customer Support Scenario; Not Real Product Terms]
+
+# Technical & Account Frequently Asked Questions
+
+Document ID: FAQ-TECH-02
+Category: faqs
+Last Reviewed: 2026-02-01
+
+## Q: Where do I find my printer serial number?
+A: Open the cartridge access door and look for the white barcode label inside. It is also printed on the back panel near the USB port.
+
+## Q: Can I scan without installing ink cartridges?
+A: On the Series P400, initial setup requires all four starter ink cartridges to be installed before the scanner subsystem becomes active.
+
+## Q: How do I register my printer?
+A: Visit the Customer Support Portal, sign in to your account, and enter your 12-character serial number and purchase date. Registration is recommended but not strictly required if you keep your original receipt.
+
+## Q: Can I download drivers without a CD?
+A: Yes, the latest Windows, macOS, and Ubuntu Linux x86_64 drivers are available from the Customer Support Portal download section.

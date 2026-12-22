@@ -1,0 +1,24 @@
+[SYNTHETIC SAMPLE DATA — Generic Customer Support Scenario; Not Real Product Terms]
+
+# Customer Support Hours, Escalation & Warranty Claim Procedure
+
+Document ID: POL-SUP-02
+Category: support_policies
+Effective Date: 2026-01-01
+Authority Level: Official Policy Document
+
+## 1. Support Operating Hours
+- Live phone support hours are Monday to Friday, 08:00 to 18:00 local time (excluding public holidays).
+- Email and online ticket submissions are accepted 24 hours a day and receive an initial response within 1 business day.
+
+## 2. Warranty Claim Submission Steps
+1. Complete the recommended troubleshooting checks for the issue.
+2. Locate the 12-character serial number and a digital copy of your proof of purchase.
+3. Submit a Return Merchandise Authorization (RMA) ticket via the Customer Support Portal or contact live phone support during operating hours.
+4. Upon approval, download the prepaid ground shipping label (valid for 14 days) and pack the printer securely without loose ink cartridges.
+
+## 3. Escalation Path
+If a repair case exceeds 10 business days without status update, customers may request supervisor escalation by referencing their RMA case number. Supervisor callbacks are scheduled within 24 business hours.
+
+## 4. Privacy & Proof of Purchase Handling
+Uploaded receipts and personal contact details are used solely to verify warranty eligibility and coordinate service logistics.

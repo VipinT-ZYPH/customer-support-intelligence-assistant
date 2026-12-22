@@ -1,0 +1,39 @@
+[SYNTHETIC SAMPLE DATA — Generic Customer Support Scenario; Not Real Product Terms]
+
+# Limited Hardware Warranty Terms & Conditions
+
+Document ID: WTY-STD-01
+Category: warranty
+Effective Date: 2026-01-01
+Authority Level: Official Policy Document
+
+## 1. Standard Warranty Coverage Duration
+All new Series P400 Desktop Printers include a 12-month (1-year) Limited Hardware Warranty starting from the original date of retail purchase by the end user. Refurbished units sold directly through authorized channels carry a 90-day Limited Hardware Warranty.
+
+## 2. What Is Covered
+During the warranty period, defects in materials and workmanship under normal intended home or small-office use are covered. Covered remedies include:
+- Free diagnostic evaluation.
+- Free repair using new or factory-recertified parts.
+- Replacement with an equivalent unit if repair is not economically feasible.
+
+There is no repair fee and no replacement fee during the first 12 months for verified manufacturing defects.
+
+## 3. Warranty Eligibility Requirements
+To initiate a warranty claim, the customer must provide:
+- Proof of purchase showing the purchase date, retailer name, and product model (receipt, invoice, or order confirmation).
+- The printer's 12-character serial number.
+- Completion of basic troubleshooting steps recommended by Customer Support.
+
+## 4. What Is Not Covered (Exclusions)
+The Limited Hardware Warranty does not cover:
+- Consumable items such as ink cartridges, printhead waste pads after normal rated life, or paper.
+- Damage caused by accidents, drops, liquid spills, lightning, power surges, or improper voltage.
+- Damage caused by unauthorized repairs, disassembly, or opening the outer chassis.
+- Damage directly proven to be caused by third-party or refilled ink cartridges. (Note: Simply using a third-party cartridge does not automatically void the entire warranty unless the cartridge directly caused the defect.)
+- Commercial high-volume use exceeding the recommended 1,500 pages/month duty cycle continuously.
+
+## 5. Fees for Out-of-Warranty or Excluded Claims
+For units beyond 12 months from purchase or claims excluded from warranty coverage, a $49 diagnostic fee applies. Customers receive a written repair quote before any paid work begins.
+
+## 6. Shipping for Warranty Repairs
+For verified in-warranty defects within the first 12 months, standard ground shipping both ways is covered via a prepaid shipping label.

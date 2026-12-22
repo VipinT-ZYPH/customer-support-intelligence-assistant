@@ -1,0 +1,29 @@
+[SYNTHETIC SAMPLE DATA — Generic Customer Support Scenario; Not Real Product Terms]
+
+# Series P400 Desktop Printer — User Manual (Hardware & Operation)
+
+Document ID: MAN-P400-01
+Category: manuals
+Revision: 2.3
+
+## 1. Product Overview
+The Series P400 Desktop Printer is a compact multifunction thermal-inkjet printer designed for home and small-office use. It supports USB 2.0, dual-band Wi-Fi (2.4 GHz and 5 GHz), duplex printing, and flatbed scanning.
+
+## 2. Power and Indicator Lights
+- Solid Green Power LED: The printer is powered on and ready to accept print jobs.
+- Blinking Amber LED: Paper jam detected, open cover, or low ink level.
+- Blinking Red LED (3 flashes): Hardware fault or printhead alignment error.
+- Solid Red LED: Critical system error; power-cycle the device and record the error code displayed on the LCD screen.
+- No Lights at All: Verify the power cord is firmly seated in both the printer rear socket and a working wall outlet. Do not use a damaged power adapter.
+
+## 3. Recommended Operating Conditions
+- Ambient temperature: 15 C to 32 C (59 F to 89.6 F).
+- Relative humidity: 20% to 80% non-condensing.
+- Maximum recommended monthly duty cycle: 1,500 pages per month.
+- Use only standard plain paper rated between 60 gsm and 120 gsm in the main input tray. Cardstock above 220 gsm must use the rear manual feed slot.
+
+## 4. Serial Number Location
+The 12-character serial number is printed on the white label inside the cartridge access door and on the rear panel above the USB port. The serial number is required when registering the product or submitting a warranty claim.
+
+## 5. Safe Maintenance
+Always unplug the printer from the wall outlet before cleaning internal rollers. Use a slightly damp lint-free cloth with distilled water only. Do not apply alcohol, ammonia, or abrasive solvents to the scanner glass or rollers.

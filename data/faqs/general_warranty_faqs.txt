@@ -1,0 +1,25 @@
+[SYNTHETIC SAMPLE DATA — Generic Customer Support Scenario; Not Real Product Terms]
+
+# Customer Support Frequently Asked Questions (General & Warranty)
+
+Document ID: FAQ-GEN-01
+Category: faqs
+Last Reviewed: 2025-04-10 (Older FAQ Snapshot)
+
+## Q: How long is the warranty on my new printer?
+A: New printers come with a 12-month standard warranty from the purchase date.
+
+## Q: What if my printer breaks after 8 months?
+A: Because 8 months is within the 12-month standard warranty window, you can request warranty repair if the fault is a manufacturing defect and not caused by accidental damage. You will need your purchase receipt and serial number.
+
+## Q: Is there a fee for express replacement?
+A: An express replacement fee of $25 applies to all warranty replacement requests.
+
+## Q: How long do I have to return a printer if I change my mind?
+A: The standard return window is 14 days from delivery for unopened items.
+
+## Q: When can I call customer support?
+A: Phone support is available 24/7 every day of the year, including holidays.
+
+## Q: Does using third-party ink void my warranty?
+A: Using third-party ink cartridges does not automatically void your warranty; however, damage directly caused by faulty or leaking third-party cartridges is excluded from coverage.
