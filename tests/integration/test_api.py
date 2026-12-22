@@ -71,6 +71,34 @@ def _build_test_container(tmp_path: Path) -> ServiceContainer:
     )
 
 
+def test_cors_allows_vite_development_origin():
+    client = TestClient(create_app())
+
+    response = client.options(
+        "/query",
+        headers={
+            "Origin": "http://localhost:5173",
+            "Access-Control-Request-Method": "POST",
+            "Access-Control-Request-Headers": "content-type",
+        },
+    )
+
+    assert response.status_code == 200
+    assert response.headers["access-control-allow-origin"] == "http://localhost:5173"
+
+    fallback_origin_response = client.options(
+        "/query",
+        headers={
+            "Origin": "http://127.0.0.1:5174",
+            "Access-Control-Request-Method": "POST",
+            "Access-Control-Request-Headers": "content-type",
+        },
+    )
+
+    assert fallback_origin_response.status_code == 200
+    assert fallback_origin_response.headers["access-control-allow-origin"] == "http://127.0.0.1:5174"
+
+
 def test_full_api_lifecycle(tmp_path: Path):
     app = create_app()
     container = _build_test_container(tmp_path)

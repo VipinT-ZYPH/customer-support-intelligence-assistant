@@ -39,6 +39,21 @@ uvicorn app.main:app --reload
 
 Open interactive API docs at `http://localhost:8000/docs`.
 
+## Frontend (Local)
+
+In a second terminal, install and start the React dashboard:
+
+```powershell
+cd frontend
+npm install
+Copy-Item .env.example .env
+npm run dev
+```
+
+Open the Vite URL shown in the terminal (normally `http://localhost:5173`). The frontend connects to `http://127.0.0.1:8000` by default; set `VITE_API_BASE_URL` in `frontend/.env` to override it. The backend allows local Vite origins on ports 5173 and 5174.
+
+See [frontend/README.md](frontend/README.md) for frontend setup, architecture, and build details.
+
 ## API Endpoints
 
 | Method | Endpoint | Purpose |
